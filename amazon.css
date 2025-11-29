@@ -1,0 +1,704 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box ;
+}
+
+#nav-container{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+}
+.logo{
+    height: inherit;
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.location{
+    height: inherit;
+    width: 13%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: sans-serif;
+    gap: 5px;
+}
+.location > main > p:first-child{
+    color: rgb(180, 177, 177);
+    font-size: 12.5px;
+}
+.location > main > p:last-child{
+    font-size: 15px;
+    font-weight: 550;
+}
+.location > i{
+    font-size: 22px;
+}
+.search{
+    height: inherit;
+    width: 44%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search > input{
+    width: 87%;
+    padding: 13px 5px;
+    border: none;
+}
+.search > i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(253, 191, 75);
+    padding: 10.5px 0;
+    width: 45px;
+    font-size: 20px;
+    color: rgb(102, 102, 102);
+    border-radius: 0 7px 7px 0;
+}
+.search > main{
+    background-color: rgb(210, 210, 210);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 50px;
+    height: 41px;
+    border-radius: 7px 0 0 7px;
+}
+.search > main {
+    font-size: 12px;
+}
+ 
+.icons{
+    height: inherit;
+    width: 30%;
+     display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+.icons > section:first-child{
+    display: flex;
+    gap: 5px;
+}
+.icons > section:first-child > p{
+    font-family: sans-serif;
+}
+.icons > section:first-child > p >i{
+    font-size: 10px;
+}
+.icons > section:nth-child(2) > p:first-child{
+    font-family: sans-serif;
+    font-size: 13px;
+}
+.icons > section:nth-child(2) > p:last-child{
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 550;
+}
+.icons > section:nth-child(2) > p:last-child > i{
+    font-size: 10px;
+}
+
+.icons > section:nth-child(3) > p:first-child{
+    font-family: sans-serif;
+    font-size: 13px;
+}
+.icons > section:nth-child(3) > p:last-child{
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 550;
+}
+.icons > section:last-child{
+    display: flex;
+    align-items: end;
+}
+.icons > section:last-child > i{
+    font-size: 25px;
+}
+.icons > section:last-child > p{
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 550;
+}
+
+
+#links{
+    height: 45px;
+    width: 100%;
+    background-color: rgb(28, 32, 51);
+    box-sizing: border-box;
+}
+
+.ico{
+    height: 35px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    box-sizing: border-box;
+}
+.ico p{
+    padding-top: 15px;
+    padding: 5px;
+}
+
+.ico p:hover{
+    border: 1px solid white;
+}
+
+.ico div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.carosal{
+    height: 320px;
+    width: 100%;
+    /* background-color: blue; */
+}
+.carosal img{
+    /* height: 320px; */
+    width: 100%;
+}
+
+/*-----LIST---CONTAINERS SECTION-----*/
+
+#list-container{
+    height: 450px;
+    width: 100%;
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 15px;
+    padding-top: 20px;
+    /* padding-bottom: 0px; */
+}
+.list1{
+    height: 400px;
+    width: 320px;
+    background-color: white;
+    /* display: flex;
+    flex-direction: column;
+    align-items: center; */
+}
+#list-container a{
+    text-decoration: none;
+    color: blue;
+}
+#list-container a:hover{
+    text-decoration: underline;
+}
+#list-container p{
+    font-size: 15px;
+}
+
+#list1-container{
+    height: 450px;
+    width: 100%;
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 15px;
+    /* padding-top: 10px; */
+    padding-bottom: 10px;
+}
+#list1-container a{
+    text-decoration: none;
+    color: blue;
+}
+#list1-container a:hover{
+    text-decoration: underline;
+}
+#list1-container p{
+    font-size: 15px;
+}
+.list1 h2{
+    padding: 10px;
+    padding-bottom: 15px;
+}
+.l1{
+    height: 370px;
+    width: 300px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    gap: 10px;
+    padding: 0px 0px 30px 20px;
+    /* align-content: center; */
+}
+.l1 img{
+    height: 100px;
+    width: 130px;
+}
+
+.list2{
+    height: 400px;
+    width: 320px;
+    background-color: white;
+}
+.list2 h2{
+    padding: 10px;
+}
+.l2{
+    height: 370px;
+    width: 300px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    gap: 10px;
+    padding: 0px 0px 190px 20px;
+    /* align-content: center; */
+}
+.l2 img{
+    height: 100px;
+    width: 130px;
+}
+
+.list3{
+    height: 400px;
+    width: 320px;
+    background-color: white;
+}
+.list3 h2{
+    padding: 10px;
+}
+.l3{
+    height: 370px;
+    width: 300px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    gap: 10px;
+    padding: 0px 0px 30px 20px;
+}
+.l3 img{
+    height: 100px;
+    width: 130px;
+}
+
+.list4{
+    height: 400px;
+    width: 320px;
+    background-color: white;
+}
+.list4 h2{
+    padding: 10px;
+}
+.l4{
+    height: 370px;
+    width: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    gap: 10px;
+    padding: 0px 0px 190px 20px;
+}
+.l4 img{
+    height: 100px;
+    width: 130px;
+}
+.list5{
+    height: 400px;
+    width: 320px;
+    background-color: lightgray;
+}
+.sin{
+    height: 130px;
+    width: 320px;
+    background-color: white;
+    padding: 20px;
+}
+.sin button{
+    height: 30px;
+    width: 270px;
+    background-color: rgba(240, 207, 20, 0.979);
+    color: black;
+    border-radius: 100px;
+    margin-top: 10px;
+    border: none;
+}
+.sin button:hover{
+    background-color: rgba(235, 200, 1, 0.979);
+}
+.tra{
+    height: 250px;
+    width: 320px;
+    background-color: white;
+    margin-top: 20px;
+}
+
+.t-img{
+    height: 130px;
+    width: 320px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.t-img img{
+    height: 100px;
+    width: 120px;
+}
+
+.t-text{
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+/*-----TOP PICKS FOR INDIA-----*/
+
+#top-picks{
+    height: 330px;
+    width: 100%;
+    /* margin-left: 20px; */
+    background-color: lightgray;
+}
+.top{
+    height: 310px;
+    width: 97.8%;
+    background-color:white;
+    margin-left: 17px;
+}
+.top div{
+    display: flex;
+    align-items: center;
+}
+.top h2{
+    padding: 20px;
+}
+.top div a{
+    text-decoration: none;
+    color:blue;
+}
+.top div a:hover{
+    text-decoration: underline;
+}
+.imgdiv{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow: auto;
+    /* gap: 20px; */
+}
+.imgdiv img{
+    padding-left: 25px;
+    width: 270px;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+/* LIVE SECTION */
+
+#live{
+    height: 350px;
+    width: 100%;
+    background-color: lightgrey;
+    /* margin: 0px 20px 0px 20px; */
+}
+.video{
+    height: 330px;
+    width: 98%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+}
+.v1{
+    height: 300px;
+    width: 40%;
+    background-color: green;
+}
+.pictures{
+    height: 300px;
+    width: 60%;
+    background-color: orange;
+}
+
+
+
+#container{
+    height: 450px;
+    width: 100%;
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 15px;
+    padding-top: 10px;
+}
+#cards{
+    height: 470px;
+    width: 100%;
+    background-color: lightgrey;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 15px;
+    /* padding-top: 10px; */
+    font-family: serif;
+}
+.card1{
+    height: 420px;
+    width: 320px;
+    background-color: white;
+}
+.card1 h2{
+    padding: 15px;
+    padding-bottom: 15px;
+}
+.c1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.c1-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.price{
+    padding-left: 20px;
+    font-size: 13px;
+}
+.cimages{
+    height: 80px;
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 22px;
+}
+.cimages img{
+    height: 70px;
+    width: 70px;
+    border: 1.5px solid grey;
+    border-radius: 10px;
+    padding: 10px;
+}
+.cimages img:hover{
+    border: 2px solid rgb(8, 116, 218);
+}
+.cimages img:active{
+    border: 2px solid rgb(8, 116, 218);
+}
+
+
+/* TRANCE LINEN SECTION */
+#trance{
+    height: 290px;
+    width: 100%;
+    background-color: lightgrey;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.linen{
+    height: 270px;
+    width: 75%;
+    background-color: white;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.linen img{
+    height: 210px;
+    width: 220px;
+}
+.rating{
+    height: 220px;
+    width: 40%;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.rating p{
+    font-size: 19px;
+}
+
+.rating button{
+    height: 30px;
+    width: 110px;
+    border-radius: 100px;
+    background-color: rgba(247, 202, 2, 0.979);
+    color: black;
+    margin-top: 7px;
+}
+.rating button:hover{
+    background-color: rgb(247, 163, 9);
+}
+
+
+
+
+/* SIGN IN SECTION */
+
+.sign{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.sign div{
+    height: 150px;
+    width: 100%;
+    border-top: 1px solid grey;
+    border-bottom: 1px solid grey;
+    padding: 25px 0px 15px 0px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign div button{
+    height: 30px;
+    width: 200px;
+    border: none;
+    background-color: rgba(241, 219, 19, 0.918);
+    border-radius: 50px ;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 10px 0px 0px 0px;
+}
+.sign div button:hover{
+    background-color: rgba(238, 204, 12, 0.979);
+}
+
+
+button{
+    height: 50px;
+    width: 100%;
+    border: none;
+    background-color: rgb(58, 75, 104);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(81, 103, 141);
+}
+
+#connect{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(37, 50, 73);
+    color: white;
+}
+.text{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    /* align-items: start; */
+    justify-content: space-evenly;
+    padding-top: 25px;
+}
+.text a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+.text a:hover{
+    text-decoration: underline;
+}
+
+.logos{
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    padding-top: 22px;
+}
+
+footer{
+    height: 370px;
+    width: 100%; 
+    background-color: rgb(22, 27, 41);
+    color: white;
+}
+
+#anchor{
+    height: 270px;
+    width: 100%;
+    background-color: rgb(22, 27, 41);
+    display: grid;
+    grid-template-columns: (repeat(4, 2fr));
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.row1{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.row1 div{
+    height: 70px;
+    width: 100%;
+    padding-left: 20px;
+}
+.row1 {
+    color: grey;
+}
+
+.row2{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.row2 div{
+    height: 70px;
+    width: 70%;
+}
+
+#anchor a{
+    text-decoration: none;
+    color: white;
+}
+.row1 div:hover{
+    text-decoration: underline;
+}
+.row2 div:hover{
+    text-decoration: underline;
+}
+
+.copyright{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.copyright p{
+    padding-top: 10px;
+}
+
+.copyright a{
+    text-decoration: none;
+    color: white;
+    padding-left: 20px;
+}
+.copyright a:hover{
+    text-decoration: underline;
+}
